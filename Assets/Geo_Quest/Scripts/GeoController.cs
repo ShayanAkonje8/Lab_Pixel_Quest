@@ -10,11 +10,11 @@ public class GeoController : MonoBehaviour
         private Rigidbody2D rb;
     private SpriteRenderer sr;
         private int variable1 = 5;
-        public int speed = 5;
+      //  public int speed = 5;
     public string nextLevel = "Level2";
     
-       string Var1 = "Hello";
-        int var2 = 3;
+     //  string Var1 = "Hello";
+     //  int var2 = 3;
     // Start is called before the first frame update
     void Start()
     {
