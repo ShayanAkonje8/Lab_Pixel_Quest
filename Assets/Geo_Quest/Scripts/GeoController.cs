@@ -84,6 +84,11 @@ public class GeoController : MonoBehaviour
                     SceneManager.LoadScene(nextLevel);
                     break;
                 }
+            case "Level3":
+                {
+                    SceneManager.LoadScene("Level3");
+                    break;
+                }
         }
         Debug.Log("Hit");
     }
