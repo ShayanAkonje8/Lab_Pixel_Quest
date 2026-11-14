@@ -191,6 +191,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Circle
       objectReference: {fileID: 0}
+    - target: {fileID: 465416305930351668, guid: f20b9f794498db445af9346cf3335338, type: 3}
+      propertyPath: m_TagString
+      value: Level3
+      objectReference: {fileID: 0}
     - target: {fileID: 9216470682242688279, guid: f20b9f794498db445af9346cf3335338, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.448377
