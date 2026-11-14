@@ -1102,7 +1102,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 217561123067532426, guid: d30e7e9dfe951264b8635f44aba7b24f, type: 3}
       propertyPath: m_ForceMagnitude
-      value: 100
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 6143696380997103103, guid: d30e7e9dfe951264b8635f44aba7b24f, type: 3}
       propertyPath: m_Name
